@@ -7,6 +7,11 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+const authRoutes = require('./routes/auth');
+app.use('/api/auth', authRoutes); 
+const groupRoutes = require('./routes/groups');
+app.use('/api/groups', groupRoutes);
+
 // Basic test route
 app.get('/', (req, res) => {
   res.send('Expense Splitter API is running!');

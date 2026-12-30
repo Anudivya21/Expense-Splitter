@@ -11,6 +11,8 @@ const authRoutes = require('./routes/auth');
 app.use('/api/auth', authRoutes); 
 const groupRoutes = require('./routes/groups');
 app.use('/api/groups', groupRoutes);
+const expenseRoutes = require('./routes/expenses');
+app.use('/api/expenses', expenseRoutes);
 
 // Basic test route
 app.get('/', (req, res) => {

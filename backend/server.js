@@ -13,6 +13,8 @@ const groupRoutes = require('./routes/groups');
 app.use('/api/groups', groupRoutes);
 const expenseRoutes = require('./routes/expenses');
 app.use('/api/expenses', expenseRoutes);
+const balanceRoutes = require('./routes/balances');
+app.use('/api/balances', balanceRoutes);
 
 // Basic test route
 app.get('/', (req, res) => {
